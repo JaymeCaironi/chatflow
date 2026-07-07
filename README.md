@@ -4,6 +4,12 @@ Chat bancário conversacional **nativo Android**, construído como estudo de cas
 
 > Projeto de estudo: o "backend" é um bot local com NLU por palavra-chave (jornadas de `saldo`, `fatura`, `pix` e handoff para `atendente`), mas o transporte é uma **porta** — há um adapter real de WebSocket (OkHttp, com reconexão e backoff) pronto para plugar num gateway de verdade sem tocar no restante do app.
 
+<p align="center">
+    <img src="docs/screenshots/home.png" width="260" alt="Tela inicial limpa, ao abrir o chat" />
+    <img src="docs/screenshots/chat.png" width="260" alt="Tela de chat com envio otimista e status de entrega" />
+    <img src="docs/screenshots/typing.png" width="260" alt="Indicador de digitação do bot" />
+</p>
+
 ## Arquitetura
 
 ```mermaid
