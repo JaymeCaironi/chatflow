@@ -1,4 +1,5 @@
 # ChatFlow 💬
+![CI](https://github.com/JaymeCaironi/chatflow/actions/workflows/ci.yml/badge.svg)
 
 Chat bancário conversacional **nativo Android**, construído como estudo de caso das práticas que uma squad de *chat nativo* em SuperApp exige: **Kotlin, Jetpack Compose, UDF, tempo real, envio otimista, testes rápidos na JVM e acessibilidade**.
 
